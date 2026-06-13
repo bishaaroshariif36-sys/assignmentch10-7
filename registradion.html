@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <style>
+        .nav {
+            text-align: center;
+            
+            
+
+        }
+        a{
+          text-decoration: none;
+          
+        }
+        a:hover{
+            color: rgb(27, 175, 234);
+        }
+        button:active{
+            background-color: blue;
+            color: aliceblue;
+        }
+        
+
+        fieldset {
+
+            background-color: rgb(201, 97, 180);
+            color: aliceblue;
+            width: 400px;
+            height: auto;
+            margin: 0 auto;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 30px;
+            border-radius: 10px 10px 10px;
+            color: black;
+            margin-bottom: 20px;
+
+        }
+        label{
+            display: inline-block;
+            width: 120px;
+        }
+        legend{
+            text-align: center;
+            background-color: rgb(166, 189, 205);
+        }
+         .button {
+            width: 100px;
+            background: skyblue;
+            width: 400px;
+            height: 30px;
+            margin-left: 30px;
+        }
+
+
+        body {
+            background: rgb(207, 202, 202);
+            margin: auto;
+        }
+
+        .top {
+            width: 80%;
+        }
+        h1{
+            text-align: center;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="top">
+        <header>
+            <h1>register know</h1>
+        </header>
+        <div class="nav">
+            <nav>
+
+                <a href="./index.html">home</a>&nbsp;&nbsp;
+                <a href="./team.html">news</a>&nbsp;&nbsp;
+                <a href="./registradion.html">register</a>&nbsp;&nbsp;
+                <a href="./contant.html">contact</a>&nbsp;&nbsp;
+
+            </nav>
+        </div><br><br>
+        <div>
+            <fieldset>
+                <legend>register form</legend>
+                <form action="">
+                    <p>
+                    <label for="full name">Full Name:</label>
+                    <input type="text" name="Full name" id="Full Name" required placeholder="Full Name"><br>
+                    </p>
+                    <p>
+                    <label for="Email">Email:</label>
+                    <input type="email" name="Email" id="Email" required placeholder="Email"><br>
+                    </p>
+                    <p>
+                    <label for="Adress">Adress</label>
+                    <input type="text" name="Adress" id="Adress" required placeholder="Adress"><br>
+                    </p>
+                    <p>
+                    <label for="gender">Gender</label>
+                    <input type="radio" name="gender" value="male">
+                    <label for="male">male</label>
+                    <input type="radio" name="gender" value="female">
+                    <label for="female"> female</label><br>
+                    </p>
+                    <p>
+                    <label for="">select your country</label>
+                    <input type="text" name="country" id="country" list="countries">
+                    <datalist id="countries">
+                        <option>somalia</option>
+                        <option>sucudi arabia</option>
+                        <option>aljeriya</option>
+                        <option>jabuti</option>
+                        <option>ciraaq</option>
+                        <option>yugandha</option>
+                    </datalist><br>
+                    </p>
+                    <p>
+                    <label for="" choose you skills>choose you skills</label><br>
+                    <input type="checkbox" name="photograph" id="photograph">
+                    <label for="photograph">photograph</label><br>
+                    <input type="checkbox" name="Editor" id="Editor">
+                    <label for="Editor">Editor</label><br>
+                    <input type="checkbox" name="Reporter" id="Reporter">
+                    <label for="anchor">Reporter</label><br>
+                    <input type="checkbox" name="anchor" id="anchor">
+                    <label for="anchor">anchor</label><br></p>
+                    <p>
+                    <label for="photo">upload photo:</label>
+                    <input type="file" name="photo" id="photo"><br><br>
+                    </p>
+                    <input type="reset" name="reset" value="CLEAR ">&nbsp;&nbsp;
+
+                    <button type="submit" value="submit">send</button> <br><br>
+
+                </form>
+            </fieldset>
+        </div>
+    </div>
+</body>
+
+</html>
